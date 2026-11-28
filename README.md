@@ -101,16 +101,40 @@
 
 
 
+### Доп задание.
+
+Добавляем в app.py ендпоинт для метрик
+
+<img width="1209" height="660" alt="image" src="https://github.com/user-attachments/assets/a5053831-23ac-4aa1-98c4-7eeb6c3127ed" />
+
+
+Пересобираем контейнер
+
+<img width="1920" height="814" alt="image" src="https://github.com/user-attachments/assets/4cb61aeb-1d36-44e9-a53b-a346ddca6b53" />
+
+
+Проверяем работу
+
+<img width="768" height="169" alt="image" src="https://github.com/user-attachments/assets/b9a83130-ea5c-46fb-bcb8-62f5d6e621fd" />
+
+<img width="1920" height="194" alt="image" src="https://github.com/user-attachments/assets/a5cf30e3-cb4a-4afd-830b-63ee36bb364a" />
+
+<img width="1920" height="148" alt="image" src="https://github.com/user-attachments/assets/897f6bc8-e8e3-4856-bf7b-9d4f139936a6" />
+
+
+Добавляем в прометеус цель
+
+<img width="1239" height="956" alt="image" src="https://github.com/user-attachments/assets/f9dee321-a8f2-4dc1-9f29-d4a538705787" />
+
+
+Перезапускаем контейнер
+
+<img width="1541" height="183" alt="image" src="https://github.com/user-attachments/assets/05018066-e711-4754-a500-7828647dd88b" />
 
 
 
+Добавил панель на дашборд
 
+<img width="1920" height="977" alt="image" src="https://github.com/user-attachments/assets/708d39f9-5584-44c5-a125-c03f6d08a050" />
 
-
-
-
-
-
-
-
-
+<img width="1920" height="958" alt="image" src="https://github.com/user-attachments/assets/12e3aee0-ba24-4a2d-b9d2-0682733eb3af" />
