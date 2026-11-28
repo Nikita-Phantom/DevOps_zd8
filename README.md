@@ -1,7 +1,7 @@
 # DevOps_zd8
 
 
-###1. Сборка веб-приложения. Flask + Redis.
+### 1. Сборка веб-приложения. Flask + Redis.
 
 Создаем веб-приложение
 
@@ -38,7 +38,7 @@
 
 
 
-###2. Делаем мониторинг. Prometheus + Grafana
+### 2. Делаем мониторинг. Prometheus + Grafana
 
 
 Пишем compose.yaml для Prometheus и Grafana
@@ -71,6 +71,45 @@
 Смотрим метрику прометеуса
 
 <img width="1920" height="989" alt="image" src="https://github.com/user-attachments/assets/9e86cda5-00c1-4bee-b730-e6fe3282ff27" />
+
+
+Добавляем мониторинг Flask-приложения
+
+<img width="1037" height="680" alt="image" src="https://github.com/user-attachments/assets/540a3da0-de84-445a-a57d-fb463d1207c2" />
+
+
+<img width="1150" height="782" alt="image" src="https://github.com/user-attachments/assets/84834eda-0528-48ca-b804-91e9207ff1df" />
+
+
+Пересобираем мониторинг
+
+<img width="654" height="129" alt="image" src="https://github.com/user-attachments/assets/4b7c636e-9b4f-4b1a-be16-f0746c6b0cc5" />
+
+<img width="1916" height="247" alt="image" src="https://github.com/user-attachments/assets/5f16af13-d693-457e-97ea-dab05c086dca" />
+
+
+Проверяем работу
+
+<img width="1920" height="788" alt="image" src="https://github.com/user-attachments/assets/7ea99536-475c-4593-b2d4-3954782d2bc9" />
+
+
+Создаешь/импортируем Дашборд
+
+<img width="1920" height="978" alt="image" src="https://github.com/user-attachments/assets/c907372e-54dc-406e-b5a2-ce4f50f1c5d5" />
+
+<img width="1912" height="990" alt="image" src="https://github.com/user-attachments/assets/4211b2d8-8edd-4d9d-a92e-7ba3164d38ea" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
